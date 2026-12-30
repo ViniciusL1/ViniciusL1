@@ -5,12 +5,6 @@
   </picture>
 </h1>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/vinicius-lima-7ba26a216/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://github.com/ViniciusL1?tab=repositories">Repositories</a> &nbsp; · &nbsp;
-  <a href="https://github.com/ViniciusL1?tab=overview">GitHub activity</a>
-</p>
-
 ## Hello
 
 <img align="right" width="86" src="./assets/trail/lookout.svg" alt="">
