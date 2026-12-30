@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 460" role="img" aria-labelledby="title">
+  <title id="title">Vinicius Lima · Full Stack Developer — Dawn at the lake</title>
+  <defs>
+    <linearGradient id="air" x2="0" y2="1">
+      <stop stop-color="#93d6dc"/>
+      <stop offset="1" stop-color="#ffd9a3"/>
+    </linearGradient>
+    <linearGradient id="lake" x2=".15" y2="1">
+      <stop stop-color="#ffe0ab"/>
+      <stop offset="1" stop-color="#428991"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#fff9d9" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#fff9d9" stop-opacity="0"/>
+    </radialGradient>
+    <path id="fir" d="M0 0l-4 20 3-2-9 18 6-2-10 17 8-3-12 20 10-4-14 21 20-4v13h4V81l19 3-12-20 8 3L6 46l8 5-10-20 5 3-7-17 3 3Z"/>
+    <g id="grove">
+      <use xlink:href="#fir" transform="translate(0 5) scale(0.99)"/>
+      <use xlink:href="#fir" transform="translate(12 22) scale(0.78)"/>
+      <use xlink:href="#fir" transform="translate(24 46) scale(0.49)"/>
+      <use xlink:href="#fir" transform="translate(36 45) scale(0.50)"/>
+      <use xlink:href="#fir" transform="translate(48 24) scale(0.76)"/>
+      <use xlink:href="#fir" transform="translate(60 15) scale(0.86)"/>
+      <use xlink:href="#fir" transform="translate(72 31) scale(0.67)"/>
+      <use xlink:href="#fir" transform="translate(84 49) scale(0.45)"/>
+      <use xlink:href="#fir" transform="translate(96 47) scale(0.48)"/>
+      <use xlink:href="#fir" transform="translate(108 30) scale(0.68)"/>
+      <use xlink:href="#fir" transform="translate(120 26) scale(0.73)"/>
+      <use xlink:href="#fir" transform="translate(132 40) scale(0.56)"/>
+      <use xlink:href="#fir" transform="translate(144 52) scale(0.41)"/>
+      <use xlink:href="#fir" transform="translate(156 49) scale(0.45)"/>
+      <use xlink:href="#fir" transform="translate(168 38) scale(0.59)"/>
+      <use xlink:href="#fir" transform="translate(180 37) scale(0.60)"/>
+      <use xlink:href="#fir" transform="translate(192 47) scale(0.47)"/>
+      <use xlink:href="#fir" transform="translate(204 55) scale(0.38)"/>
+      <use xlink:href="#fir" transform="translate(216 52) scale(0.42)"/>
+      <use xlink:href="#fir" transform="translate(228 46) scale(0.49)"/>
+      <use xlink:href="#fir" transform="translate(240 47) scale(0.47)"/>
+    </g>
+    <path id="reeds" d="M0 0Q-5-30-28-49Q-8-39 3-15Q-1-58 11-73Q4-42 8-18Q16-44 34-49Q14-32 12 0Z"/>
+    <style>
+      undefined (prefers-reduced-motion: no-preference) {
+        #waves { animation: ripple 6.7s ease-in-out infinite alternate }
+        #pollen { animation: float 9.3s ease-in-out infinite alternate }
+        #clouds { animation: drift 26s ease-in-out infinite alternate }
+        #glint { animation: shimmer 4s ease-in-out infinite alternate }
+        #eyes { transform-origin: 917px 292px; animation: blink 7s infinite }
+        #chest { transform-origin: 930px 363px; animation: breathe 3.25s ease-in-out infinite alternate }
+        #tail { transform-origin: 955px 357px; animation: sweep 5.7s ease-in-out infinite alternate }
+        #ear { transform-origin: 933px 281px; animation: twitch 11s infinite }
+        #grass { transform-origin: 1100px 405px; animation: sway 4.9s ease-in-out infinite alternate }
+      }
+      undefined drift { to { transform: translateX(48px) } }
+      undefined shimmer { to { opacity: .4; transform: translateX(6px) } }
+      undefined blink { 0%,72%,76%,100% { transform: scaleY(1) } 74% { transform: scaleY(.06) } }
+      undefined breathe { to { transform: scaleY(1.022) } }
+      undefined sweep { to { transform: rotate(12deg) } }
+      undefined twitch { 0%,55%,59%,100% { transform: rotate(0) } 57% { transform: rotate(13deg) } }
+      undefined sway { to { transform: skewX(5deg) } }
+    </style>
+  </defs>
+  <g id="sky">
+    <path fill="url(#air)" d="M0 0H1200V300H0Z"/>
+
+    <circle cx="795" cy="129" r="192" fill="url(#halo)"/>
+    <circle cx="795" cy="129" r="44" fill="#fff9d9"/>
+    <path id="clouds" fill="#fff9d9" opacity=".45" d="M535 85q55-4 80-13t49-1q31-2 71 14Zm365-32q48-4 71-12t44 2q18-2 86 10ZM610 158q53-11 66-9t37 1l76 8Z"/>
+    <path fill="none" stroke="#123c42" stroke-width="2.5" stroke-linecap="round" d="M613 125q9-1 15 6 2-8 13-11m15-11q6 0 10 4 2-6 9-7m-95 42q7 0 10 4 2-6 9-7"/>
+  </g>
+  <g id="identity" fill="#123c42">
+    <text x="64" y="117" font-family="Georgia, serif" font-size="76">Vinicius Lima</text>
+    <text x="69" y="164" font-family="Arial, sans-serif" font-size="23" letter-spacing="5">FULL STACK DEVELOPER</text>
+  </g>
+  <g id="mountains">
+    <path fill="#b19789" d="M0 231L107 197 201 224 302 206 422 242 510 203 544 197 608 170 646 191 670 188 760 231 830 194 861 191 981 105 1003 120 1021 117 1130 190 1200 166V305H0Z"/>
+    <path fill="#ffd9a3" opacity=".62" d="M981 105l-41 55 32-19 9 9 12-22 36 22-8-33-18 3ZM608 170l-42 35 40-17 9 7 9-16Z"/>
+    <path fill="#648e88" d="M0 179Q89 194 170 228T352 251T512 237T717 274Q857 245 936 203T1085 162L1200 122V307H0Z"/>
+    <path fill="#ffe0ab" opacity=".35" d="M220 274Q450 246 592 266T1000 228V296H220Z"/>
+  </g>
+  <g id="water">
+    <path fill="url(#lake)" d="M0 282H1200V460H0Z"/>
+    <path fill="#648e88" opacity=".28" d="M0 282H704L412 316 368 312 210 367 0 389ZM1200 282H845L1060 352Z"/>
+    <g stroke="#fff9d9" stroke-linecap="round" fill="none">
+      <path id="waves" opacity=".45" stroke-width="2" d="M350 323h178m66-27h59m-151 76h77m-205 24h83m218-51h50m-118 72h123m-205-83h27"/>
+      <path id="glint" stroke-width="4" d="M762 286h62m-49 7h39m-57 8h51m-23 9h51m-77 11h36m8 0h14m-40 14h54m-87 15h52m10 0h34m-80 19h61m-86 21h44m17 0h18"/>
+    </g>
+  </g>
+  <g id="forest" fill="#39746b">
+    <use xlink:href="#grove" transform="translate(0 193) scale(1 .99)"/>
+    <use xlink:href="#grove" transform="translate(234 241) scale(.8 .5)"/>
+    <use xlink:href="#grove" transform="translate(417 263) scale(.56 .22)"/>
+    <use xlink:href="#grove" transform="translate(1200 177) scale(-1 1.23)"/>
+    <use xlink:href="#grove" transform="translate(968 247) scale(-.55 .42)"/>
+    <path d="M0 230L230 256 417 270 600 284 0 305ZM1200 220L984 263 826 283 1200 302Z"/>
+  </g>
+  <g id="bank" fill="#1e504e">
+    <use xlink:href="#fir" transform="translate(28 118) scale(2.8)"/>
+    <use xlink:href="#fir" transform="translate(94 207) scale(1.65)"/>
+    <use xlink:href="#fir" transform="translate(1170 10) scale(4)"/>
+    <use xlink:href="#fir" transform="translate(1098 123) scale(2.5)"/>
+    <use xlink:href="#fir" transform="translate(1052 211) scale(1.5)"/>
+    <path d="M0 295Q144 304 193 328T396 357L0 379ZM1200 252Q1090 281 1040 320T894 354L850 371 831 391 738 424 647 460H1200Z"/>
+    <path fill="#39746b" d="M850 371l44-17 138-11-62 22-75 1-64 25Z"/>
+  </g>
+  <g id="mascot" fill="#0c101c">
+    <path id="tail" d="M951 355C980 367 982 395 1014 380S1057 369 1063 379" fill="none" stroke="#0c101c" stroke-width="14" stroke-linecap="round"/>
+    <g id="chest">
+      <path d="M915 300Q907 317 914 337L910 356Q900 358 905 364H963C984 348 956 316 937 298Z"/>
+      <path id="ear" d="M923 277L943 259 941 290Z"/>
+      <path d="M900 289L899 261 916 275Q947 269 943 294C942 317 891 312 900 289Z"/>
+      <path fill="#fff9d9" opacity=".58" d="M899 261l4 23-4 10Zm16 48q-5 9-1 24l2-20Z"/>
+      <path id="eyes" fill="#ffda88" d="M905 289q8-1 8 6-7 1-8-6Zm15 6q0-7 10-6-2 7-10 6Z"/>
+    </g>
+  </g>
+  <g id="vegetation" fill="#103438">
+    <path d="M0 329Q95 337 164 386T478 460H0ZM1200 322Q1120 411 964 402T758 460H1200Z"/>
+    <path id="pollen" stroke="#ffda88" stroke-width="3" stroke-linecap="round" d="M176 340h.2M209 362h.2M1034 305h.2M1092 332h.2M992 326h.2"/>
+    <g id="grass">
+      <use xlink:href="#reeds" transform="translate(1102 413) scale(1.4)"/>
+      <use xlink:href="#reeds" transform="translate(1164 389) scale(-1 1)"/>
+      <use xlink:href="#reeds" transform="translate(866 436) scale(.6)"/>
+      <use xlink:href="#reeds" transform="translate(133 388) scale(1.1)"/>
+      <use xlink:href="#reeds" transform="translate(199 418) scale(-.7 .7)"/>
+    </g>
+    <path fill="#fff9d9" opacity=".8" d="M155 351l7 5-8 2-4-6Zm34 21 5 3-7 3Zm889-55 5 5-8 1Zm-36 14 4 4-7 2Zm-15-20 6 4-7 2Z"/>
+  </g>
+</svg>

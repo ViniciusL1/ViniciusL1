@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 170">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #bug { animation: hover 3.7s ease-in-out infinite alternate }
+      #tail { transform-origin: 91px 135px; animation: turn 5.4s ease-in-out infinite alternate }
+    }
+    @keyframes hover { to { transform: translate(13px,-9px) } }
+    @keyframes turn { to { transform: rotate(-12deg) } }
+  </style>
+  <circle cx="80" cy="82" r="70" fill="#ffdfad"/>
+  <path fill="#648e88" d="M10 91l45-29 38 26 49-35q21 51-25 86H43Q14 119 10 91Z"/>
+  <path fill="#205659" d="M8 135Q60 117 146 137L116 150H41Z"/>
+  <g fill="#0c101c">
+    <path id="tail" fill="none" stroke="#0c101c" stroke-width="10" stroke-linecap="round" d="M91 134Q150 161 139 105"/>
+    <path d="M60 135L64 94Q48 90 49 74L43 48 65 60 81 57 99 39 97 72Q100 84 86 93C111 104 119 140 92 139Z"/>
+    <path fill="#ffda88" d="M55 72l9 3q-7 6-9-3Zm17 0 9-6q1 9-9 6Z"/>
+  </g>
+  <g id="bug" fill="#39746b">
+    <path d="M29 33q-18-5-13-12t13 12q-3-22 5-18t-5 18Z"/>
+    <circle cx="29" cy="33" r="3"/>
+  </g>
+</svg>

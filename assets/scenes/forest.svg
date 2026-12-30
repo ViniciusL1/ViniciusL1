@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360">
+  <title>6 contributions over 52 weeks ending 2026-12-26</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#93d6dc"/><stop offset="1" stop-color="#fff0cb"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1200V288H0Z"/>
+  <circle cx="983" cy="103" r="42" fill="#fff9d9"/>
+  <path fill="#b19789" opacity=".46" d="M0 144L137 98 299 179 471 112 604 173 675 158 791 198 934 164 1116 79 1200 118V268H0Z"/>
+  <path fill="#648e88" opacity=".52" d="M0 154Q240 227 450 190T754 199T1200 142V280H0Z"/>
+  <path fill="#d2dcc1" d="M0 231Q170 211 300 229T700 222T1200 216V287H0Z"/>
+  <g id="weeks">
+    <g transform="translate(39 238)"><title>2025-12-28 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(61 240)"><title>2026-01-04 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(83 243)"><title>2026-01-11 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(105 246)"><title>2026-01-18 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(127 250)"><title>2026-01-25 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(149 253)"><title>2026-02-01 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(171 256)"><title>2026-02-08 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(193 258)"><title>2026-02-15 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(215 259)"><title>2026-02-22 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(237 260)"><title>2026-03-01 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(259 259)"><title>2026-03-08 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(281 257)"><title>2026-03-15 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(303 255)"><title>2026-03-22 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(325 251)"><title>2026-03-29 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(347 248)"><title>2026-04-05 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(369 244)"><title>2026-04-12 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(391 240)"><title>2026-04-19 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(413 237)"><title>2026-04-26 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(435 234)"><title>2026-05-03 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(457 232)"><title>2026-05-10 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(479 231)"><title>2026-05-17 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(501 231)"><title>2026-05-24 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(523 231)"><title>2026-05-31 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(545 233)"><title>2026-06-07 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(567 235) skewX(3)">
+      <title>2026-06-14 · 3 contributions</title>
+      <path stroke="#55484a" stroke-width="3" d="M0 0V-72"/>
+      <path fill="#28615e" d="M0 -78Q-2 -44 -6 -39l6 -2 6 3Q3 -44 0 -78Z M0 -62Q-2 -29 -9 -24l9 -2 9 3Q3 -29 0 -62Z M0 -45Q-2 -14 -11 -9l11 -2 11 3Q3 -14 0 -45Z"/>
+    </g>
+    <g transform="translate(589 237)"><title>2026-06-21 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(611 240)"><title>2026-06-28 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(633 242)"><title>2026-07-05 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(655 244)"><title>2026-07-12 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(677 245)"><title>2026-07-19 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(699 246)"><title>2026-07-26 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(721 247)"><title>2026-08-02 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(743 247)"><title>2026-08-09 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(765 247)"><title>2026-08-16 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(787 247)"><title>2026-08-23 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(809 247)"><title>2026-08-30 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(831 247) skewX(0)">
+      <title>2026-09-06 · 1 contributions</title>
+      <path stroke="#55484a" stroke-width="3" d="M0 0V-55"/>
+      <path fill="#28615e" d="M0 -61Q-2 -36 -6 -31l6 -2 6 3Q3 -36 0 -61Z M0 -48Q-2 -24 -9 -19l9 -2 9 3Q3 -24 0 -48Z M0 -35Q-2 -12 -11 -7l11 -2 11 3Q3 -12 0 -35Z"/>
+    </g>
+    <g transform="translate(853 247)"><title>2026-09-13 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(875 248)"><title>2026-09-20 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(897 249)"><title>2026-09-27 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(919 250)"><title>2026-10-04 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(941 251)"><title>2026-10-11 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(963 252)"><title>2026-10-18 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(985 253)"><title>2026-10-25 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(1007 253)"><title>2026-11-01 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(1029 253)"><title>2026-11-08 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(1051 252)"><title>2026-11-15 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(1073 250)"><title>2026-11-22 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(1095 248)"><title>2026-11-29 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(1117 245) skewX(-4)">
+      <title>2026-12-06 · 2 contributions</title>
+      <path stroke="#55484a" stroke-width="3" d="M0 0V-65"/>
+      <path fill="#28615e" d="M0 -71Q-2 -41 -6 -36l6 -2 6 3Q3 -41 0 -71Z M0 -56Q-2 -27 -9 -22l9 -2 9 3Q3 -27 0 -56Z M0 -41Q-2 -14 -11 -9l11 -2 11 3Q3 -14 0 -41Z"/>
+    </g>
+    <g transform="translate(1139 242)"><title>2026-12-13 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+    <g transform="translate(1161 239)"><title>2026-12-20 · 0 contributions</title><ellipse rx="4" ry="2" fill="#648e88"/></g>
+  </g>
+  <path fill="#123c42" d="M0 275Q180 259 423 274T841 271T1200 265V360H0Z"/>
+  <g font-family="Georgia, serif" fill="#123c42">
+    <text x="30" y="48" font-size="34">6 contributions · 3 active weeks</text>
+    <text x="1170" y="46" text-anchor="end" font-size="26">2025-12-28 — 2026-12-26</text>
+    <text x="600" y="327" text-anchor="middle" font-size="29" fill="#fff9d9">Primary languages by repo   ·   JavaScript × 2   ·   Kotlin × 2   ·   TypeScript × 2</text>
+  </g>
+</svg>

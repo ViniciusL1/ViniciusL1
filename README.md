@@ -1,76 +1,71 @@
-# 👋 Hi, I'm Vinicius Lima
-
-### FullStack Developer
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/scenes/landscape-night.svg">
+    <img width="100%" src="./assets/scenes/landscape-day.svg" alt="Vinicius Lima · Full Stack Developer">
+  </picture>
+</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vinicius-lima-7ba26a216/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/vinicius-lima-7ba26a216/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://github.com/ViniciusL1?tab=repositories">Repositories</a> &nbsp; · &nbsp;
+  <a href="https://github.com/ViniciusL1?tab=overview">GitHub activity</a>
 </p>
 
----
+## Hello
+
+<img align="right" width="86" src="./assets/trail/lookout.svg" alt="">
+
+I’m Vinicius Lima, a full stack developer. I build backend services with **Java and Spring Boot** and interactive interfaces with **TypeScript and Angular**.
+
+My interests include software engineering and architecture, particularly how API design and component boundaries affect performance, code quality, and long-term maintenance.
+
+<br clear="right">
+
+## My Toolkit
+
+### Backend
+
+<p>
+  <img src="./assets/icons/java.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;Java &nbsp;
+  <img src="./assets/icons/springboot.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;Spring&nbsp;Boot
+</p>
+
+### Frontend
+
+<p>
+  <img src="./assets/icons/typescript.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;TypeScript &nbsp;
+  <img src="./assets/icons/angular.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;Angular &nbsp;
+  <img src="./assets/icons/react.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;React &nbsp;
+  <img src="./assets/icons/bootstrap.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;Bootstrap
+</p>
+
+### Database
+
+<p>
+  <img src="./assets/icons/postgresql.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;PostgreSQL &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/mysql-dark.svg"><img src="./assets/icons/mysql.svg" width="28" height="28" align="middle" alt=""></picture>&#8288;&nbsp;MySQL &nbsp;
+  <img src="./assets/icons/sqlite.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;SQLite
+</p>
+
+### Mobile
+
+<p>
+  <img src="./assets/icons/kotlin.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;Kotlin &nbsp;
+  <img src="./assets/icons/jetpackcompose.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;Jetpack&nbsp;Compose
+</p>
+
+### Tools
+
+<p>
+  <img src="./assets/icons/androidstudio.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;Android&nbsp;Studio &nbsp;
+  <img src="./assets/icons/intellij.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;IntelliJ&nbsp;IDEA &nbsp;
+  <img src="./assets/icons/vscode.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;VS&nbsp;Code &nbsp;
+  <img src="./assets/icons/obsidian.svg" width="28" height="28" align="middle" alt="">&#8288;&nbsp;Obsidian
+</p>
 
 <p align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=ViniciusL1&show_icons=true&theme=tokyonight" />
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViniciusL1&layout=compact&theme=tokyonight" />
 </p>
 
-## Technologies
-
-<table align="center">
-<tr>
-<td valign="top" width="50%">
-
-### Backend
-
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk" />
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-
-</td>
-
-<td valign="top" width="50%">
-
-### Frontend
-
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-
-</td>
-</tr>
-
-<tr>
-<td valign="top">
-
-### Database
-
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
-
-</td>
-
-<td valign="top">
-
-### Android
-
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-<img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" align="center">
-
-### 🛠️ Tools
-
-<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" /> 
-<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" /> 
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" /> 
-<img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" />
-
-</td>
-</tr>
-</table>
+<img width="100%" src="./assets/scenes/shore.svg" alt="A black cat sleeping by the lake.">
